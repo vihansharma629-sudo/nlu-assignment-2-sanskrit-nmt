@@ -10,7 +10,7 @@
 |---|---|
 | `G25AIT1226_Vihan_Sharma.ipynb` | Full training + inference notebook (run this) |
 | `Report_Vihan_Sharma_G25AIT1226.pdf` | Written report (7 pages) |
-| `submission_template.csv` | Format reference (real one is produced by the notebook) |
+| `submission.csv` | Model predictions on the test set (Sanskrit source → English translation) |
 | `README.md` | This file |
 
 ## How to run
