@@ -1,0 +1,21 @@
+# Dataset (IITJ-provided, not for public distribution)
+data/
+
+# Tokenizer artifacts
+bpe/
+
+# Trained model checkpoints (large binary files)
+best.pt
+checkpoint_latest.pt
+
+# Python environment / cache
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Training run artifacts
+training_stdout.log
+training.pid
+
+# Submission zip
+G25AIT1226_Vihan_Sharma_Assignment2.zip
